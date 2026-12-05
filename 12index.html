@@ -1,1 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales Factory 360 — AI-Powered Digital Growth Specialist</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #050914;
+      color: #f8fafc;
+    }
+    .grid-bg {
+      background-image:
+        radial-gradient(circle at 20% 15%, rgba(132, 204, 22, 0.12), transparent 40%),
+        radial-gradient(circle at 80% 20%, rgba(6, 182, 212, 0.14), transparent 42%),
+        linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, #a3e635 0%, #22d3ee 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .cta-gradient {
+      background: linear-gradient(90deg, #a3e635 0%, #22d3ee 100%);
+      color: #04111d;
+    }
+    .cta-gradient:hover {
+      filter: brightness(1.08);
+      box-shadow: 0 0 28px rgba(34, 211, 238, 0.35);
+    }
+    .neon-card {
+      background: rgba(11, 18, 34, 0.88);
+      border: 1px solid rgba(34, 211, 238, 0.22);
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .neon-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(163, 230, 53, 0.6);
+      box-shadow: 0 10px 30px rgba(6, 182, 212, 0.12);
+    }
+    .blue-card {
+      background: rgba(11, 18, 34, 0.9);
+      border: 1px solid rgba(59, 130, 246, 0.32);
+    }
+  </style>
+</head>
+<body class="grid-bg min-h-screen antialiased selection:bg-lime-400 selection:text-slate-950">
 
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#050914]/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#top" class="flex items-center gap-3 group">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full border border-lime-400/50 bg-slate-900/90 shadow-[0_0_15px_rgba(163,230,53,0.2)]">
+          <svg class="h-6 w-6 text-lime-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M3.6 9h16.8M3.6 15h16.8"></path>
+            <path d="M12 3a14.5 14.5 0 0 1 0 18"></path>
+            <path d="M9 15l6-6m0 0h-4m4 0v4" class="text-cyan-400" stroke="#22d3ee"></path>
+          </svg>
+        </span>
+        <div>
+          <span class="block text-sm font-extrabold tracking-widest text-white sm:text-base">SALES FACTORY 360</span>
+          <span class="block text-[10px] font-medium tracking-wider text-cyan-400">WE SALES EXPERIENCE</span>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-medium text-slate-300 md:flex">
+        <a href="#about" class="transition hover:text-lime-400">About</a>
+        <a href="#expertise" class="transition hover:text-lime-400">Core Expertise</a>
+        <a href="#mission" class="transition hover:text-lime-400">Mission &amp; Strategy</a>
+        <a href="#contact" class="transition hover:text-lime-400">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="openCapabilitiesBtn" type="button" class="hidden rounded-lg border border-lime-400/70 bg-lime-400/5 px-4 py-2 text-xs font-semibold tracking-wider text-lime-300 transition hover:bg-lime-400/15 sm:inline-flex">
+          My Work &amp; Capabilities
+        </button>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="inline-flex items-center justify-center rounded-lg border border-slate-700 p-2 text-slate-300 hover:border-lime-400 hover:text-lime-400 md:hidden">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobileMenu" class="hidden border-t border-slate-800 bg-[#070d1c] px-4 py-4 md:hidden">
+      <div class="flex flex-col gap-3 text-sm font-medium text-slate-200">
+        <a href="#about" class="mobile-nav-link rounded-md px-2 py-1.5 hover:bg-slate-800/70">About</a>
+        <a href="#expertise" class="mobile-nav-link rounded-md px-2 py-1.5 hover:bg-slate-800/70">Core Expertise</a>
+        <a href="#mission" class="mobile-nav-link rounded-md px-2 py-1.5 hover:bg-slate-800/70">Mission &amp; Strategy</a>
+        <a href="#contact" class="mobile-nav-link rounded-md px-2 py-1.5 hover:bg-slate-800/70">Contact</a>
+        <button id="openCapabilitiesMobileBtn" type="button" class="mt-1 rounded-lg border border-lime-400/70 bg-lime-400/10 px-4 py-2 text-left text-xs font-semibold tracking-wider text-lime-300">
+          My Work &amp; Capabilities
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="mx-auto max-w-7xl px-4 pb-16 pt-14 sm:px-6 sm:pt-20 lg:px-8">
+      <div class="max-w-4xl">
+        <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-lime-400/40 bg-lime-400/10 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-lime-300">
+          <span class="h-2 w-2 rounded-full bg-lime-400 animate-pulse"></span>
+          AI-POWERED DIGITAL GROWTH SPECIALIST
+        </div>
+
+        <h1 class="text-4xl font-extrabold uppercase leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">
+          SCALE YOUR BRAND WITH <span class="gradient-text">AI &amp; DIGITAL INNOVATION</span>
+        </h1>
+
+        <p class="mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+          Hi, I'm Haris. I help businesses increase online sales, strengthen their digital presence, attract more customers, and grow their brands using artificial intelligence, creative content, and modern digital solutions.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a href="#contact" class="cta-gradient inline-flex items-center gap-2.5 rounded-xl px-6 py-3.5 text-xs font-extrabold uppercase tracking-[0.16em] transition">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+              <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+            </svg>
+            ELEVATE YOUR BRAND
+          </a>
+          <a href="#expertise" class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900/70 px-5 py-3.5 text-xs font-bold uppercase tracking-[0.14em] text-slate-200 transition hover:border-cyan-400 hover:text-cyan-300">
+            Explore 3 Growth Pillars
+          </a>
+        </div>
+      </div>
+
+      <!-- 4 Feature Summary Cards -->
+      <div class="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="neon-card rounded-2xl p-5">
+          <div class="mb-3 flex h-9 w-9 items-center justify-center rounded-lg bg-lime-400/15 text-lime-400">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+          </div>
+          <h3 class="text-base font-bold text-white">AI Video Marketing</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-400">Promotional commercials, viral hooks, and high-converting short-form content.</p>
+        </div>
+
+        <div class="neon-card rounded-2xl p-5">
+          <div class="mb-3 flex h-9 w-9 items-center justify-center rounded-lg bg-cyan-400/15 text-cyan-400">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M9 21V9"></path></svg>
+          </div>
+          <h3 class="text-base font-bold text-white">Website &amp; Brand Identity</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-400">Modern, conversion-focused layout design and visual identity systems.</p>
+        </div>
+
+        <div class="neon-card rounded-2xl p-5">
+          <div class="mb-3 flex h-9 w-9 items-center justify-center rounded-lg bg-lime-400/15 text-lime-400">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg>
+          </div>
+          <h3 class="text-base font-bold text-white">Creative Content</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-400">Original digital marketing campaigns, graphics, and brand storytelling.</p>
+        </div>
+
+        <div class="neon-card rounded-2xl p-5">
+          <div class="mb-3 flex h-9 w-9 items-center justify-center rounded-lg bg-cyan-400/15 text-cyan-400">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3v18h18"></path><path d="m19 9-5 5-4-4-3 3"></path></svg>
+          </div>
+          <h3 class="text-base font-bold text-white">Sales Growth</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-400">Transforming online presence into an effective multi-channel revenue engine.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="border-t border-slate-800/70 bg-[#070c1a]/70 py-16 sm:py-20">
+      <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <div class="lg:col-span-7">
+          <p class="text-xs font-bold uppercase tracking-[0.22em] text-lime-400">ABOUT HARIS</p>
+          <h2 class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">Hi, I'm Haris.</h2>
+          <p class="mt-3 text-lg font-medium text-cyan-300">
+            I specialize in bridging the gap between artificial intelligence and strategic business growth.
+          </p>
+          <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+            In today's fast-moving digital landscape, standing out requires more than standard tactics—it demands a seamless fusion of creativity, cutting-edge technology, and business strategy. I partner with forward-thinking businesses to increase online sales, elevate digital brand authority, and turn online touchpoints into high-performing customer acquisition channels.
+          </p>
+
+          <div class="mt-6 rounded-2xl border border-lime-400/35 bg-[#0b1326] p-5 sm:p-6">
+            <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-lime-400">MY MISSION</p>
+            <blockquote class="mt-2 text-sm italic leading-relaxed text-slate-200 sm:text-base">
+              "My mission is to bridge the gap between artificial intelligence and business growth by delivering innovative, creative, and effective digital solutions. I believe in combining creativity, technology, and strategy to help businesses stand out in competitive digital markets."
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="overflow-hidden rounded-2xl border border-cyan-400/30 bg-slate-950 shadow-[0_0_40px_rgba(6,182,212,0.12)]">
+            <img src="your-image-here.jpg" alt="Sales Factory 360 Showcase" class="h-auto w-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Expertise Section -->
+    <section id="expertise" class="border-t border-slate-800/70 py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <p class="text-xs font-bold uppercase tracking-[0.22em] text-cyan-400">CORE EXPERTISE</p>
+        <h2 class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">3 Growth Pillars</h2>
+        <p class="mt-3 max-w-2xl text-sm text-slate-300 sm:text-base">
+          Structured digital solutions designed to build trust, capture attention, and drive measurable revenue.
+        </p>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <div class="blue-card rounded-2xl p-6">
+            <span class="inline-block rounded-md bg-cyan-400/15 px-2.5 py-1 text-xs font-bold text-cyan-300">01</span>
+            <h3 class="mt-4 text-xl font-bold text-white">AI Video &amp; Ad Production</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              High-impact AI commercials, product promos, and social reels engineered to stop the scroll and convert viewers into buyers.
+            </p>
+          </div>
+
+          <div class="blue-card rounded-2xl p-6">
+            <span class="inline-block rounded-md bg-lime-400/15 px-2.5 py-1 text-xs font-bold text-lime-300">02</span>
+            <h3 class="mt-4 text-xl font-bold text-white">Brand &amp; Web Presence</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Cohesive visual identity, modern landing pages, and clear positioning that make your brand look credible and memorable.
+            </p>
+          </div>
+
+          <div class="blue-card rounded-2xl p-6">
+            <span class="inline-block rounded-md bg-cyan-400/15 px-2.5 py-1 text-xs font-bold text-cyan-300">03</span>
+            <h3 class="mt-4 text-xl font-bold text-white">Conversion &amp; Growth Strategy</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Data-informed content funnels, audience targeting, and multi-platform growth workflows focused on consistent sales.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Strategy Section -->
+    <section id="mission" class="border-t border-slate-800/70 bg-[#070c1a]/70 py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <p class="text-xs font-bold uppercase tracking-[0.22em] text-lime-400">MISSION &amp; STRATEGY</p>
+        <h2 class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">How We Drive Results</h2>
+        <div class="mt-8 grid gap-6 sm:grid-cols-3">
+          <div class="neon-card rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-lime-300">Creative Storytelling</h3>
+            <p class="mt-2 text-sm text-slate-300">Compelling hooks and visual narratives tailored to your target audience.</p>
+          </div>
+          <div class="neon-card rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-cyan-300">AI-Accelerated Execution</h3>
+            <p class="mt-2 text-sm text-slate-300">Faster turnaround and scalable variations using modern AI creative tools.</p>
+          </div>
+          <div class="neon-card rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-lime-300">Sales-First Focus</h3>
+            <p class="mt-2 text-sm text-slate-300">Every asset is built with clear calls-to-action and real business outcomes in mind.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="border-t border-slate-800/70 py-16 sm:py-20">
+      <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+        <p class="text-xs font-bold uppercase tracking-[0.22em] text-cyan-400">GET IN TOUCH</p>
+        <h2 class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">Ready to Grow Your Brand?</h2>
+        <p class="mx-auto mt-3 max-w-xl text-sm text-slate-300 sm:text-base">
+          Let's discuss your goals and create AI-powered content and digital growth strategies for your business.
+        </p>
+
+        <form id="contactForm" class="neon-card mx-auto mt-8 max-w-xl space-y-4 rounded-2xl p-6 text-left">
+          <div>
+            <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300">Your Name</label>
+            <input id="name" name="name" type="text" required placeholder="Haris" class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950/80 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none" />
+          </div>
+          <div>
+            <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300">Email Address</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950/80 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none" />
+          </div>
+          <div>
+            <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-300">Project Details</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tell me about your brand, product, or video ad goals..." class="mt-1.5 w-full rounded-xl border border-slate-700 bg-slate-950/80 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none"></textarea>
+          </div>
+          <button type="submit" class="cta-gradient w-full rounded-xl px-6 py-3.5 text-xs font-extrabold uppercase tracking-[0.16em] transition">
+            Send Inquiry
+          </button>
+          <p id="formStatus" class="hidden text-center text-xs font-medium text-lime-400">Thanks! Your message has been prepared.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 bg-[#040812] py-8 text-center text-xs text-slate-400">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <p class="font-semibold tracking-wider text-slate-300">SALES FACTORY 360 — WE SALES EXPERIENCE</p>
+      <p class="mt-1">© <span id="year"></span> Sales Factory 360. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Capabilities Modal -->
+  <div id="capabilitiesModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
+    <div class="neon-card w-full max-w-lg rounded-2xl p-6">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <h3 class="text-lg font-bold text-white">My Work &amp; Capabilities</h3>
+        <button id="closeCapabilitiesBtn" type="button" class="rounded-lg p-1 text-slate-400 hover:bg-slate-800 hover:text-white">✕</button>
+      </div>
+      <ul class="mt-4 space-y-2.5 text-sm text-slate-300">
+        <li>• AI Commercial &amp; Product Promotional Videos</li>
+        <li>• High-Retention Short-Form Ads (Reels, TikTok, Shorts)</li>
+        <li>• Brand Identity, Landing Pages &amp; Visual Systems</li>
+        <li>• Sales-Focused Digital Growth &amp; Creative Campaigns</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn?.addEventListener('click', () => {
+      mobileMenu?.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu?.classList.add('hidden'));
+    });
+
+    const modal = document.getElementById('capabilitiesModal');
+    const openBtn = document.getElementById('openCapabilitiesBtn');
+    const openMobileBtn = document.getElementById('openCapabilitiesMobileBtn');
+    const closeBtn = document.getElementById('closeCapabilitiesBtn');
+
+    const toggleModal = (show) => {
+      if (!modal) return;
+      modal.classList.toggle('hidden', !show);
+      modal.classList.toggle('flex', show);
+    };
+
+    openBtn?.addEventListener('click', () => toggleModal(true));
+    openMobileBtn?.addEventListener('click', () => {
+      mobileMenu?.classList.add('hidden');
+      toggleModal(true);
+    });
+    closeBtn?.addEventListener('click', () => toggleModal(false));
+    modal?.addEventListener('click', (e) => {
+      if (e.target === modal) toggleModal(false);
+    });
+
+    const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+    contactForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formStatus?.classList.remove('hidden');
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
